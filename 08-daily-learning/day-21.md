@@ -39,8 +39,8 @@
 
 ## Evidence
 
-- Git commit: 
-- File/demo: 
+- Git commit: 6ca08e1 (HEAD -> main, origin/main, origin/HEAD) Add CLI testing framework and examples for health check toolkit
+- File/demo: https://github.com/AshuApurva14/sre-platform-90-days/tree/main/01-foundations/week-03-python/day-21-cli-testing/projects
 
 ## Problem / Confusion
 

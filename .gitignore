@@ -31,3 +31,11 @@ crash.log
 dist/
 build/
 *.egg-info/
+
+# Logs
+*.log
+
+# Test coverage
+.coverage
+htmlcov/
+
